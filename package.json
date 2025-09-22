@@ -24,7 +24,7 @@
     "lint:ts": "tsc --noEmit"
   },
   "dependencies": {
-    "@octokit/core": "^4.0.5",
+    "@octokit/core": "^7.0.4",
     "@types/fontfaceobserver": "^2.1.0",
     "@types/markdown-to-jsx": "^7.0.1",
     "@vercel/analytics": "^0.1.6",
